@@ -35,8 +35,8 @@ describe("end to end with the scripted model", () => {
     assert.ok(countParsable(res.text) >= 8);
   });
   it("is deterministic for a given seed", async () => {
-    const a = await evaluate(scriptedClient(golden.articles), { model: "claude-haiku-4-5", variant: "v1", chunkSize: 25 }, VIBECODER, golden);
-    const b = await evaluate(scriptedClient(golden.articles), { model: "claude-haiku-4-5", variant: "v1", chunkSize: 25 }, VIBECODER, golden);
+    const a = await evaluate(scriptedClient(golden.articles), { model: "claude-haiku-5-5", variant: "v1", chunkSize: 25 }, VIBECODER, golden);
+    const b = await evaluate(scriptedClient(golden.articles), { model: "claude-haiku-5-5", variant: "v1", chunkSize: 25 }, VIBECODER, golden);
     assert.deepEqual(a.metrics, b.metrics);
   });
 });

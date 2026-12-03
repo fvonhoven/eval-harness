@@ -16,8 +16,8 @@ export const RUNS_DIR = new URL("runs/", ROOT);
 export const MATRIX: RankOptions[] = [
   { model: "gpt-4o-mini", variant: "v1", chunkSize: 25 },
   { model: "gpt-4o-mini", variant: "v2", chunkSize: 25 },
-  { model: "claude-haiku-4-5", variant: "v1", chunkSize: 25 },
-  { model: "claude-haiku-4-5", variant: "v2", chunkSize: 25 },
+  { model: "claude-haiku-5-5", variant: "v1", chunkSize: 25 },
+  { model: "claude-haiku-5-5", variant: "v2", chunkSize: 25 },
 ];
 
 export type Mode = "live" | "replay" | "scripted";

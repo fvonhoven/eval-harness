@@ -30,7 +30,7 @@
       "topKOverlap": 0.5,
       "k": 8
     },
-    "v1/claude-haiku-4-5/chunk25": {
+    "v1/claude-haiku-5-5/chunk25": {
       "n": 40,
       "parsed": 40,
       "parseCoverage": 1,
@@ -44,7 +44,7 @@
       "topKOverlap": 0.75,
       "k": 8
     },
-    "v2/claude-haiku-4-5/chunk25": {
+    "v2/claude-haiku-5-5/chunk25": {
       "n": 40,
       "parsed": 40,
       "parseCoverage": 1,

@@ -27,7 +27,7 @@ export type ScriptedOptions = {
 
 const PRESETS: Record<string, ScriptedOptions> = {
   "gpt-4o-mini": { seed: 11, noise: 0.3, preamble: 0.15, slashForm: 0.1, dropLine: 0.1, modelBias: 0 },
-  "claude-haiku-4-5": { seed: 23, noise: 0.25, preamble: 0.05, slashForm: 0.0, dropLine: 0.05, modelBias: 1 },
+  "claude-haiku-5-5": { seed: 23, noise: 0.25, preamble: 0.05, slashForm: 0.0, dropLine: 0.05, modelBias: 1 },
 };
 
 export function presetFor(model: string): ScriptedOptions {

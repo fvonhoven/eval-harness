@@ -40,6 +40,9 @@ data/golden.json ---> rank.ts (prompt v1 or v2) ---> model ---> parse.ts ---> as
 
 ## Results
 
+
+Model note: the numbers below were measured with claude-sonnet-4-5 and claude-haiku-4-5 (and gpt-4o-mini where shown) before Anthropic retired the 4.5 models on November 30, 2026. The code now defaults to claude-sonnet-5-5 and claude-haiku-5-5 at their current list prices, so a fresh `npm run measure` will produce different cost figures. These tables stay until it is re-run.
+
 Live, 2026-11-19: real responses from gpt-4o-mini and claude-haiku-4-5, temperature 0, recorded to `data/replay/golden.json`. `npm run measure` with no keys replays that recording and prints these same tables.
 
 ```
